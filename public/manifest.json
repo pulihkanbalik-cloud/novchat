@@ -1,0 +1,14 @@
+{
+  "name": "NovChat",
+  "short_name": "NovChat",
+  "description": "Chat online dengan kawan-kawan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070712",
+  "theme_color": "#070712",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
